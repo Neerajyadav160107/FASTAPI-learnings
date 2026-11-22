@@ -17,5 +17,5 @@ def get_user() :
     return {
         "name" : "SURAJ",
         "age"  : 21 ,
-        "pasword" : "1234567890"
+        "password" : "1234567890"
     }
